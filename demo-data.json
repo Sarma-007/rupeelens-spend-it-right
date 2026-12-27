@@ -1,0 +1,123 @@
+{
+  "demo_label": "Synthetic sample plan. Every creator row and outcome is fictional.",
+  "budget_inr": 1000000,
+  "allocated_inr": 980000,
+  "held_back_inr": 20000,
+  "expected_views": 875185,
+  "creators": [
+    {
+      "creator_id": "C242",
+      "followers": 935124,
+      "topic": "yoga",
+      "price_per_post_inr": 120000,
+      "expected_views_per_post": 180887,
+      "range_low": 135386,
+      "range_high": 231332,
+      "risk_index": 0.53,
+      "score": 1.1475941666666667,
+      "posts": 1,
+      "spend_inr": 120000
+    },
+    {
+      "creator_id": "C119",
+      "followers": 940168,
+      "topic": "food",
+      "price_per_post_inr": 120000,
+      "expected_views_per_post": 118968,
+      "range_low": 89043,
+      "range_high": 152146,
+      "risk_index": 0.53,
+      "score": 0.75476375,
+      "posts": 1,
+      "spend_inr": 120000
+    },
+    {
+      "creator_id": "C293",
+      "followers": 236531,
+      "topic": "nutrition",
+      "price_per_post_inr": 40000,
+      "expected_views_per_post": 33596,
+      "range_low": 25145,
+      "range_high": 42964,
+      "risk_index": 0.53,
+      "score": 0.6394362499999999,
+      "posts": 3,
+      "spend_inr": 120000
+    },
+    {
+      "creator_id": "C071",
+      "followers": 843158,
+      "topic": "wellness",
+      "price_per_post_inr": 120000,
+      "expected_views_per_post": 97368,
+      "range_low": 72876,
+      "range_high": 124521,
+      "risk_index": 0.53,
+      "score": 0.6177312500000001,
+      "posts": 1,
+      "spend_inr": 120000
+    },
+    {
+      "creator_id": "C169",
+      "followers": 1800000,
+      "topic": "food",
+      "price_per_post_inr": 300000,
+      "expected_views_per_post": 234474,
+      "range_low": 175494,
+      "range_high": 299864,
+      "risk_index": 0.53,
+      "score": 0.595025,
+      "posts": 1,
+      "spend_inr": 300000
+    },
+    {
+      "creator_id": "C170",
+      "followers": 520778,
+      "topic": "sports",
+      "price_per_post_inr": 120000,
+      "expected_views_per_post": 93020,
+      "range_low": 69621,
+      "range_high": 118960,
+      "risk_index": 0.53,
+      "score": 0.5901454166666666,
+      "posts": 1,
+      "spend_inr": 120000
+    },
+    {
+      "creator_id": "C159",
+      "followers": 231359,
+      "topic": "fitness",
+      "price_per_post_inr": 40000,
+      "expected_views_per_post": 28017,
+      "range_low": 20970,
+      "range_high": 35830,
+      "risk_index": 0.53,
+      "score": 0.53325,
+      "posts": 1,
+      "spend_inr": 40000
+    },
+    {
+      "creator_id": "C019",
+      "followers": 204609,
+      "topic": "food",
+      "price_per_post_inr": 40000,
+      "expected_views_per_post": 21663,
+      "range_low": 16214,
+      "range_high": 27705,
+      "risk_index": 0.53,
+      "score": 0.41230125000000006,
+      "posts": 1,
+      "spend_inr": 40000
+    }
+  ],
+  "constraints": {
+    "minimum_creators": 4,
+    "creator_count": 8,
+    "max_posts_per_creator": 3,
+    "max_budget_share_per_creator": 0.35,
+    "max_creators_1m_followers_plus": 2,
+    "number_over_cap": 0.3
+  },
+  "approver_required": true,
+  "decision_note": "The planner leaves any budget with weak incremental value uncommitted."
+}

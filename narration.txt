@@ -1,0 +1,11 @@
+RupeeLens is our answer to EnCode's Spend It Right challenge. A brand commits budget before it knows how the next posts will perform. We make that choice accountable with a forecast, an uncertainty range, and a reason beside every recommendation. Think of it as a risk receipt for every rupee.
+
+The manager enters a goal, audience, topics, and budget. Trend Scout forecasts topic growth from earlier weeks. Influencer Intel predicts posts against a creator's usual result. Campaign Auditor checks abnormal jumps, missing periods, and topic shifts. The planner weighs all three, applies the fictional price card, and enforces the campaign caps.
+
+Here, a high-protein snack brand has one million rupees. The planner selects eight fictional creator IDs, allocates nine hundred eighty thousand rupees within the caps, and leaves twenty thousand uncommitted. It forecasts about eight hundred seventy-five thousand post views, not sales. Each creator and every result in this example is synthetic.
+
+Now I ask it to cut the budget to six hundred thousand rupees. The prototype updates the brief, rebuilds post counts, and shows the revised spend and reserve. The explanation reads numbers from the planner's structured output. This offline demo uses a deterministic parser; a production language model would narrate the plan without inventing metrics.
+
+The model uses a chronological split: earlier posts for training, the next period for tuning, and the final weeks for testing. Ten percent of creator IDs stay unseen. On synthetic data, the model's error is fourteen and a half percent lower than the usual-result baseline. Its eighty-percent range contains eighty-two percent of test outcomes.
+
+These are reproducible code checks, not real-world performance. Strengths include hard budget limits, visible uncertainty, and human approval. Risks include uneven regional coverage, platform restrictions, and the fact that views do not equal sales. For India, start with licensed regional data, a blind test, then a small brand pilot. If evidence cannot explain a spend, don't spend it yet.

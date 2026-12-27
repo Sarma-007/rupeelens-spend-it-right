@@ -1,0 +1,70 @@
+{
+  "data_label": "synthetic demonstration data; not a public-data benchmark",
+  "split": {
+    "train_days": "0-252",
+    "tune_days": "253-308",
+    "test_days": "309-364",
+    "unseen_creators": 30,
+    "total_creators": 300
+  },
+  "model": {
+    "type": "ridge regression",
+    "features": [
+      "log_usual",
+      "log_followers",
+      "topic_match",
+      "is_video",
+      "topic_growth_4w",
+      "momentum_5v5",
+      "posts_last_28d"
+    ],
+    "tuned_alpha": 100.0,
+    "tuning_mae": 0.16650960447313914
+  },
+  "held_out_test": {
+    "n": 1886,
+    "mae_log_ratio": 0.1627463027617392,
+    "usual_result_baseline_mae": 0.1902454404942001,
+    "range_coverage": 0.8181336161187699,
+    "range_median_width": 0.535722388029827
+  },
+  "held_out_seen_creators": {
+    "n": 1706,
+    "mae_log_ratio": 0.16260725650907557,
+    "usual_result_baseline_mae": 0.19030184597905195
+  },
+  "held_out_unseen_creators": {
+    "n": 180,
+    "mae_log_ratio": 0.16406415224531753,
+    "usual_result_baseline_mae": 0.18971084184332657
+  },
+  "baseline_80_range": [
+    -0.32076925103877246,
+    0.5251008159513564
+  ],
+  "interval_residual_quantiles": [
+    -0.28974156493039743,
+    0.2459808230994295
+  ],
+  "trend_scout": {
+    "test_dates": 5,
+    "top10_mean_hits_in_actual_fastest_20pct": 5.2,
+    "random_choice_expected_hits": 2.0,
+    "status": "synthetic 50-topic time-series backtest"
+  },
+  "campaign_auditor": {
+    "runs": 20,
+    "altered_histories_per_run": 10,
+    "auditor_mean_caught": 7.4,
+    "jump_baseline_mean_caught": 4.45,
+    "status": "synthetic injected-perturbation exercise"
+  },
+  "llm_cost_per_plan_usd": 0.0,
+  "llm_status": "No external language-model API call in this prototype; deterministic JSON-to-text fallback only.",
+  "limitations": [
+    "Synthetic data only",
+    "No real creator campaign outcome",
+    "No external LLM in the demo",
+    "No causal ROI claim"
+  ]
+}
